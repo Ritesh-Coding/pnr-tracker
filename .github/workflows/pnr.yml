@@ -1,8 +1,8 @@
 name: Daily PNR status
 
 on:
-  schedule:
-    - cron: "0 11 * * *"   # 11:00 UTC = 16:30 IST
+  # schedule:
+  #   - cron: "0 11 * * *"   # 11:00 UTC = 16:30 IST
   workflow_dispatch:        # lets you run it by hand to test
 
 jobs:
